@@ -1,0 +1,658 @@
+.body {
+	font-family: arial, sans-serif;
+}
+.centered {
+  text-align: center;
+}
+.noire {
+	color: black;
+	text-decoration: none;
+}
+
+.blanc {
+	color: white;
+	text-decoration: none;
+}
+
+.lien {
+	background-color: none;
+	text-align: center;
+	text-decoration: none;
+	color: black;
+}
+
+.loar {
+	font-size: 16px;
+	text-decoration: none;
+	background-color: #F8F8F8;
+	border: none;
+	font-weight: bold;
+}
+
+p {
+	color: gray;
+}
+
+h1 {
+	font-size: 48px;
+}
+
+h2 {
+	font-size: 34px;
+}
+
+h3 {
+	font-size: 25px;
+	color: gray;
+}
+
+h4 {
+	font-size: 25px;
+	color: black;
+}
+
+h5 {
+	font-size: 20px;
+	color: black;
+}
+
+h6 {
+	font-size: 14px;
+	color: black;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin: 0px;
+	font-family: arial;
+}
+
+input {
+	background-color: #f8f8f8;
+	border: none;
+}
+
+a {
+	text-decoration: none;
+}
+
+.barrePRE {
+	overflow: hidden;
+	position: sticky;
+	background-color: white;
+	width: 100%;
+	top: 0;
+	left: 0;
+	right: 0;
+}
+
+.logo {
+	margin: 0px 0px 0px 200px;
+	float: left;
+}
+
+.barre2 {
+	overflow: hidden;
+	display: flex;
+	float: right;
+	width: 50%;
+	margin: 0px 0px 0px 200px;
+
+}
+
+.buy {
+	overflow: hidden;
+	height: 40px;
+	margin: 5px;
+	font-weight: bold;
+	text-align: center;
+	vertical-align: middle;
+	padding: 0 16px;
+	font-size: 16px;
+	line-height: 40px;
+	border-radius: 4px;
+	border: none;
+	background-color: #2768FF;
+}
+
+.liste {
+	display: flex;
+	float: left;
+	padding: 5px;
+}
+
+.li {
+	margin: 10px;
+	font-size: 16px;
+	font-weight: 600;
+
+}
+
+.plateau1 {
+	overflow: hidden;
+	background-image: url("../Images/banner.png");
+	background-position: center;
+	background-position: left;
+	height: 720px;
+	background-size: 100%;
+
+}
+
+.sous1 {
+	text-align: justify;
+	overflow: hidden;
+	width: 40%;
+	margin: 350px 200px 350px 200px;
+}
+
+.bouton1 {
+	overflow: hidden;
+	display: flex;
+}
+
+.texte {
+	overflow: hidden;
+}
+
+.DOWNLOAD {
+	overflow: hidden;
+	height: 20px;
+	margin-top: 15px;
+	font-weight: 400;
+	text-align: center;
+	vertical-align: middle;
+	padding: 0 16px;
+	font-size: 16px;
+	line-height: 20px;
+}
+
+.plateau2 {
+	overflow: hidden;
+	background-color: white;
+	background-size: 100%;
+}
+
+.sous2 {
+	text-align: left;
+	margin: 30px 50px 0px 50px;
+	overflow: hidden;
+	padding: 140px 140px 10px 140px;
+
+}
+
+.sous3 {
+	overflow: hidden;
+	float: left;
+	width: 37%;
+}
+
+.sous4 {
+	overflow: hidden;
+	float: right;
+	width: 58%;
+	margin-top: 25px;
+}
+
+.sous4a {
+	display: flex;
+	margin: 20px;
+	overflow: hidden;
+}
+
+.sous5 {
+	overflow: hidden;
+	float: left;
+	width: 100%;
+	margin-top: 110px;
+}
+
+.plateau3 {
+	background-color: #f8f8f8;
+	padding-top: 50px;
+	overflow: hidden;
+}
+
+.plateau4 {
+	padding: 100px 200px 0px 200px;
+	overflow: hidden;
+}
+
+.a {
+	margin-right: 100px;
+}
+
+.sous6 {
+	margin: 50px;
+	text-align: center;
+}
+
+.centrer {
+	text-align: center;
+	width: max-content;
+	margin: auto;
+}
+
+.sous7 {
+	margin-bottom: 100px;
+	overflow: hidden;
+	display: flex;
+}
+
+.plateau5 {
+	background-color: #F8F8F8;
+	padding: 125px 200px 0px 200px;
+	overflow: hidden;
+}
+
+.sous8 {
+	padding: 0px 0px 0px 0px;
+	overflow: hidden;
+}
+
+.sous8b {
+	overflow: hidden;
+	margin-top: 250px;
+}
+
+.sous8a {
+	width: 38%;
+	float: left;
+	overflow: hidden;
+}
+
+.sous9 {
+	padding-left: 15px;
+	margin: 35px 10px 50px 0px;
+	overflow: hidden;
+}
+
+.sous9a {
+	float: right;
+	margin-bottom: 50px;
+	overflow: hidden;
+	display: flex;
+}
+
+.b {
+	display: flex;
+}
+
+.plateau6 {
+	overflow: hidden;
+	padding: 100px;
+	background-size: 100%;
+	background-position-x: center;
+	background-position-y: center;
+	height: 430px;
+	background-image: url("Images/austin Kleon.jpg");
+}
+
+.sous10 {
+	overflow: hidden;
+	width: 40%;
+	padding: 10px;
+	margin: 35px 0px 0px 65px;
+}
+
+.sous10a {
+	overflow: hidden;
+	margin-bottom: 10px;
+}
+
+.sous10b {
+	overflow: hidden;
+	width: 100%;
+	display: flex;
+	margin: 50px 0px 50px 0px;
+
+}
+
+.bare {
+	overflow: hidden;
+	padding: 4px;
+	height: 150px;
+	border-radius: 4px;
+	border: none;
+	background-color: lightgray;
+
+}
+
+.sous10d {
+	overflow: hidden;
+	margin: 10px;
+	margin-left: 24px;
+	text-align: justify;
+	width: 70%;
+	font-size: 25px;
+}
+
+.sous10e {
+	overflow: hidden;
+}
+
+.c {
+	font-weight: 300px;
+	font-size: 16px;
+
+}
+
+.name {
+	font-weight: 100px;
+}
+
+.plateau7 {
+	overflow: hidden;
+	padding: 50px 100px 0px 100px;
+	background-color: #F8F8F8;
+	;
+}
+
+.sous11 {
+	overflow: hidden;
+	margin: 70px 100px 0px 100px;
+}
+
+.sous11a {
+	overflow: hidden;
+	float: left;
+	width: 30%;
+}
+
+.sous11b {
+	overflow: hidden;
+	float: right;
+	width: 65%;
+	margin-top: 0px;
+}
+
+.sous11c {
+	overflow: hidden;
+	display: flex;
+}
+
+.e {
+	padding-top: 300px;
+}
+
+.f {
+	overflow: hidden;
+	width: 48%;
+	margin: 25px;
+	display: flex;
+	text-align: justify;
+}
+
+.g {
+	margin-top: 50px;
+	color: blue;
+
+}
+
+.plateau8 {
+	overflow: hidden;
+	padding: 130px 135px 100px 135px;
+}
+
+.sous12 {
+	overflow: hidden;
+}
+
+.sous12a {
+	text-align: center;
+	overflow: hidden;
+	margin-bottom: px;
+}
+
+.featured {
+	margin-top: 25px;
+	overflow: hidden;
+	display: flex;
+}
+
+.sous12b {
+	border: 1px solid whitesmoke;
+	margin-left: 30px;
+	overflow: hidden;
+	border-radius: 10px;
+	height: 100px;
+
+
+}
+
+.sous12d {
+	margin-top: 40px;
+	overflow: hidden;
+	margin-left: 40px;
+
+}
+
+.plateauBuy {
+	height: 700px;
+	overflow: hidden;
+	padding: 130px 200px 100px 170px;
+	background-color: #F8F8F8;
+}
+
+.sous13 {
+	overflow: hidden;
+}
+
+.sous13a {
+	overflow: hidden;
+	padding-bottom: 0px;
+	display: flex;
+	margin-bottom: 10px;
+}
+
+.sous13b {
+	overflow: hidden;
+	float: left;
+	width: 55%;
+}
+
+.brand {
+	overflow: hidden;
+	float: right;
+}
+
+.brand {
+	overflow: hidden;
+	display: flex;
+	margin-top: 20px;
+
+}
+
+.brandL {
+	border-radius: 5px;
+	padding-right: 20px;
+}
+
+.i {
+	overflow: hidden;
+	margin-bottom: 20px;
+}
+
+.j {
+	overflow: hidden;
+	text-align: center;
+}
+
+.k {
+	overflow: hidden;
+	margin: 20px;
+	width: 45%;
+	background-color: white;
+	border-radius: 5px;
+	padding: 10px;
+	height: 150px;
+	padding-top: 40px;
+}
+
+.preview {
+	overflow: hidden;
+	display: flex;
+	margin-left: 75px;
+}
+
+.listen {
+	overflow: hidden;
+	margin-top: 10px;
+	display: flex;
+	margin-left: 55px;
+}
+
+.preview1 {
+	overflow: hidden;
+	background-color: white;
+	padding: 10px 20px 10px 20px;
+	margin-right: 15px;
+}
+
+.preview2 {
+	overflow: hidden;
+	background-color: white;
+	padding: 10px 20px 10px 20px;
+}
+
+.q {
+	overflow: hidden;
+	display: flex;
+
+}
+
+.boutonpreli {
+	overflow: hidden;
+	margin-top: 10px;
+}
+
+.listen1 {
+	overflow: hidden;
+	background-color: white;
+	padding: 10px 20px 10px 20px;
+	margin-right: 15px;
+}
+
+.listen2 {
+	overflow: hidden;
+	background-color: white;
+	padding: 10px 20px 10px 20px;
+}
+
+.buttonD {
+	background-color: white;
+	border: none;
+	font-size: 17px;
+}
+
+.plateau10 {
+	overflow: hidden;
+	display: flex;
+	height: 500px;
+	padding-top: 50px;
+	background-color: #f8f8f8;
+}
+
+.contact {
+	overflow: hidden;
+	width: 100%;
+	padding: 80px 105px 0px 105px;
+}
+
+.contact1 {
+	float: left;
+	width: 30%;
+}
+
+.contact2 {
+	float: right;
+	width: 30%;
+}
+
+.contact3 {
+	display: flex;
+	margin: 50px 0px 15px 0px;
+}
+
+.nom {
+	width: 50%;
+	margin-right: 15px;
+	font-size: 14px;
+}
+
+.email {
+	width: 50%;
+	margin-left: 15px;
+	font-size: 14px;
+}
+
+.message {
+	font-size: 14px;
+}
+
+.send {
+	margin-top: 20px;
+}
+
+.plateau11 {
+	background-color: #D8F5FF;
+	overflow: hidden;
+	height: 400px;
+	padding: 100px 200px 20px 200px;
+}
+
+.sousX {
+	overflow: hidden;
+	display: flex;
+	margin-bottom: 180px;
+}
+
+.infosup {
+	overflow: hidden;
+	display: flex;
+	float: left;
+	font-size: 16px;
+}
+
+.liste1 {
+	overflow: hidden;
+}
+
+.liste2 {
+	overflow: hidden;
+	margin-left: 100px;
+}
+
+.liste3 {
+	overflow: hidden;
+	margin-left: 100px;
+}
+
+.espace {
+	margin-bottom: 20px;
+}
+
+.follow {
+	overflow: hidden;
+	float: right;
+	margin-left: 250px;
+	font-size: 14px;
+}
+
+.space {
+	margin-top: 60px;
+	margin-bottom: 10px;
+}
+
+.com {
+	overflow: hidden;
+	display: flex;
+}
+
+.fleche {
+	overflow: hidden;
+	margin-left: 100px;
+}
